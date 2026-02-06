@@ -19,5 +19,5 @@
 #
 ---
 include:
-  - board: nice_nano_v2   # 使用するコントローラーボード名
+  - board: nice_nano   # 使用するコントローラーボード名
     shield: one_key       # 先ほど作った名前
